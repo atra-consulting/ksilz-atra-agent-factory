@@ -4,6 +4,6 @@
   "private": true,
   "dependencies": {
     "@anthropic-ai/claude-code": "2.1.353",
-    "@fission-ai/openspec": "2.0.0"
+    "@fission-ai/openspec": "2.5.0"
   }
 }
